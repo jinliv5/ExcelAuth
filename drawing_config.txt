@@ -1,4 +1,4 @@
-appenabled2 = 1
+appenabled2 = 0
 allow_batch = 1
 allow_manual = 1
 allow_manual_proc = 1
@@ -12,4 +12,4 @@ allow_gap = 1
 allow_stamp = 1
 min_version = 0.1.24
 # allow_versions = 0.1.9
-# revoked = U6DG-MHWE-V6EF-PFW2,QO5V-W4FA-6PZL-LTTM
+revoked = U6DG-MHWE-V6EF-PFW2
